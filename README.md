@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0091-decode-ways](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/0091-decode-ways) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/0042-trapping-rain-water) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -208,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/0200-number-of-islands) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Adarsh9611/75DaysLeetCodeChallenge/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
